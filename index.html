@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Workout Plan</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+  body {
+    margin: 0;
+    background: #f5f7fa;
+    font-family: 'Roboto', sans-serif;
+    color: #333;
+  }
+  header {
+    padding: 1.5rem;
+    background: #3b82f6;
+    color: white;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: 700;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+  .day-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+    padding: 1.5rem 2rem;
+    transition: box-shadow 0.3s ease;
+  }
+  .day-card:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  }
+  .day-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+    color: #2563eb;
+  }
+  ul.exercises {
+    padding-left: 1.2rem;
+    line-height: 1.5;
+  }
+  ul.exercises li {
+    margin-bottom: 0.6rem;
+  }
+  /* Emoji styling */
+  .emoji {
+    margin-right: 6px;
+  }
+  @media (max-width: 600px) {
+    main {
+      margin: 1rem;
+      padding: 0 0.5rem;
+    }
+    .day-card {
+      padding: 1rem 1.2rem;
+    }
+  }
+</style>
+</head>
+<body>
+<header>Weekly Workout Plan</header>
+<main>
+  <article class="day-card">
+    <h2 class="day-title">Monday – Upper Body + Core</h2>
+    <ul class="exercises">
+      <li><span class="emoji">🏋️‍♂️</span>Backpack Push-Ups (add books for weight): 3 sets x 12–15 reps</li>
+      <li><span class="emoji">🎒</span>Backpack Rows (using a loaded backpack, bent over): 3 sets x 12–15 reps</li>
+      <li><span class="emoji">🪑</span>Triceps Dips (using a sturdy chair): 3 sets x 10–15 reps</li>
+      <li><span class="emoji">💪</span>Standing Oblique Crunches: 3 sets x 15 reps/side</li>
+      <li><span class="emoji">⏱️</span>Plank: 3 sets x 30–45 seconds</li>
+      <li><span class="emoji">🏋️‍♂️</span>Biceps Curl with Backpack: 3 sets x 12 reps</li>
+    </ul>
+  </article>
+
+  <article class="day-card">
+    <h2 class="day-title">Tuesday – Lower Body + Core</h2>
+    <ul class="exercises">
+      <li><span class="emoji">🦵</span>Bodyweight Squats (add backpack for extra resistance): 3 sets x 15–20 reps</li>
+      <li><span class="emoji">↩️</span>Reverse Lunges: 3 sets x 12 reps/leg</li>
+      <li><span class="emoji">🍑</span>Glute Bridges: 3 sets x 15 reps</li>
+      <li><span class="emoji">🪑</span>Step-Ups (using sturdy chair/bench): 3 sets x 10 reps/leg</li>
+      <li><span class="emoji">📚</span>Standing Side Bends (hold books for resistance): 3 sets x 15 reps/side</li>
+      <li><span class="emoji">🐞</span>Dead Bug Core Exercise: 3 sets x 10 reps/side</li>
+    </ul>
+  </article>
+
+  <article class="day-card">
+    <h2 class="day-title">Thursday – Arms + Core</h2>
+    <ul class="exercises">
+      <li><span class="emoji">🏋️‍♂️</span>Backpack Biceps Curl: 3 sets x 12–15 reps</li>
+      <li><span class="emoji">🎒</span>Triceps Backpack Extensions (hold backpack overhead): 3 sets x 12 reps</li>
+      <li><span class="emoji">🤸‍♂️</span>Pike Push-Ups (hips high, works shoulders): 3 sets x 10–12 reps</li>
+      <li><span class="emoji">🤸‍♂️</span>Standing V-Ups (reach up, lift one knee at a time): 3 sets x 15 reps/side</li>
+      <li><span class="emoji">🚴‍♂️</span>Bicycle Crunches (if tolerated): 3 sets x 20 reps</li>
+      <li><span class="emoji">⏳</span>Static Bent-Knee Hold (sit, knees bent, hold position): 3 sets x 20 seconds</li>
+    </ul>
+  </article>
+
+  <article class="day-card">
+    <h2 class="day-title">Saturday – Full Body + Core</h2>
+    <ul class="exercises">
+      <li><span class="emoji">🤸‍♂️</span>Push-Ups (regular or incline): 3 sets x max reps</li>
+      <li><span class="emoji">🎒</span>Backpack Deadlifts (stand, hinge at hips, lift backpack): 3 sets x 12 reps</li>
+      <li><span class="emoji">🪑</span>Chair Triceps Dips: 3 sets x 12 reps</li>
+      <li><span class="emoji">🎒</span>Backpack Rows: 3 sets x 12 reps</li>
+      <li><span class="emoji">💪</span>Crunches: 3 sets x 20 reps</li>
+      <li><span class="emoji">⏱️</span>Plank: 3 sets x 45 seconds</li>
+    </ul>
+  </article>
+</main>
+
+<script>
+  // Just a placeholder if any interactivity is needed later
+  // For now, no JS behavior needed
+</script>
+</body>
+</html>
